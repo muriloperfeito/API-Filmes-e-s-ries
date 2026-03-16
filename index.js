@@ -160,3 +160,9 @@ app.get("/series/:id", function (req, res) {
 
     return res.json(serie)
 })
+
+
+ 
+app.listen(3000, () => {
+    console.log("Servidor rodando em http://localhost:3000")
+})
