@@ -44,4 +44,6 @@ Abra o navegador em: http://localhost:3000
 - Node.js 
 - Express.js
 
-## Notas - Os dados são armazenados em memória (reiniciar o servidor apaga tudo)
+## Notas - 
+
+Os dados são armazenados em memória (reiniciar o servidor apaga tudo)
